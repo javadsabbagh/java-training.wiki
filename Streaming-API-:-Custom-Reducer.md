@@ -1,0 +1,1 @@
+Creating a custom reducer in Java 8 Streaming API is fairly straightforward.
